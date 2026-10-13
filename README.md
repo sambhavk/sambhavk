@@ -10,9 +10,11 @@ That's the primitive, not the solution. None of them answer what happens after y
 
 Those questions only show up at scale, which is why the tooling for them barely exists yet. So I'm building [theved.ai](https://theved.ai) — a human oversight platform for agentic products. Cases arrive with context and reasoning already assembled, routed by who's actually equipped to decide, fully audited after the fact. The bet is that human review is a system to be engineered, not headcount to be added.
 
-### Systems I wanted to see work
+### My personal tinkering
 
 [**distributed-inference-poc**](https://github.com/sambhavk/distributed-inference-poc) — one LLM split across two machines over llama.cpp's RPC backend, partitioning layers across Metal and CUDA. Started as an attempt to run a model locally for my openclaw setup.
+
+[**inference-engineering**](https://github.com/sambhavk/inference-engineering) — collection of notebooks dedicated to learning inferencing from scratch.
 
 [**nat-holepunching-poc**](https://github.com/sambhavk/nat-holepunching-poc) — a peer-to-peer VPN built from WireGuard and NAT hole punching: let two machines behind their own NATs find each other and then hand the connection to WireGuard, with no relay in the middle. Parked for now, picking it back up later. Getting two machines to talk directly through hostile networks is an older and stranger problem than it looks.
 
